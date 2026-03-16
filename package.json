@@ -1,0 +1,18 @@
+{
+  "name": "fha-loan-limit-api",
+  "version": "1.0.0",
+  "description": "FHA loan limit lookup API - search by FIPS code, county name, or state",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "build-data": "node scripts/generate-data.js"
+  },
+  "keywords": ["fha", "loan-limits", "mortgage", "hud", "fips", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
